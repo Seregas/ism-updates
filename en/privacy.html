@@ -24,6 +24,7 @@
 <h3>What it stores</h3>
 <ul>
 <li>Your settings in <code>~/Library/Application Support/InputSourceManager/settings.json</code>, including words you undid or converted manually (shown on the Typing tab, where you can remove them).</li>
+<li>Clipboard history, only if you turn it on (it is off by default), in <code>~/Library/Application Support/InputSourceManager/clipboard-history.json</code>, readable only by your account. It is not synced to other devices. Passwords (marked by a password manager or copied from one) are never written to disk: they stay in memory for a few minutes and are gone when the app quits. You can clear the history and exclude apps.</li>
 </ul>
 <h3>What it never does</h3>
 <ul>

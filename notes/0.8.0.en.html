@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input Source Manager 0.8.0</title>
+<style>body{font:14px/1.5 -apple-system,sans-serif;margin:12px 16px;color-scheme:light dark}</style></head>
+<body>
+<h3>What’s new</h3>
+<ul>
+<li><b>Switching while typing</b> (Typing tab, off by default): the layout changes after the first few letters once it is clear the word is typed in the wrong layout (<code>ghb</code> → “при”, then typing continues in Ukrainian). How many letters to wait for is configurable, 3 to 6.</li>
+<li>Layout correction now also handles words no dictionary knows — names, slang, technical terms (<code>re,thytntc</code> → “кубернетес”, <code>вщслук</code> → “docker”). Correctly typed terms such as “kubectl” or “nginx” are left alone. Can be turned off on the Typing tab.</li>
+</ul>
+</body></html>

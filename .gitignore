@@ -1,0 +1,11 @@
+# Published to a public repository: keys and credentials must never be here.
+*.pem
+*.p8
+*.p12
+*.key
+.env*
+*private*
+*ed25519*
+*keychain*
+*token*
+*secret*

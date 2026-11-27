@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input Source Manager</title>
+<meta name="description" content="Switches the keyboard layout per app and website and fixes text typed in the wrong layout. For macOS 13 and later.">
+<link rel="alternate" hreflang="uk" href="../">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<nav class="lang"><a href="../">Українська</a><strong>English</strong></nav>
+<header>
+  <img src="../icon.png" alt="">
+  <h1>Input Source Manager</h1>
+  <p class="lead">The right keyboard layout in every app and on every website.</p>
+  <a class="button" id="download" href="../downloads/">Download for macOS</a>
+  <p class="small" id="version">macOS 13 or later · Apple silicon and Intel · Free</p>
+</header>
+<section class="features">
+  <div><h3>Rules for apps</h3><p>Terminal always in English, Telegram in Ukrainian. Spotlight, Raycast and Alfred too.</p></div>
+  <div><h3>Rules for websites</h3><p>Per domain or URL pattern in Safari, Chrome, Arc, Edge, Brave and more, plus the address bar.</p></div>
+  <div><h3>Fixes the wrong layout</h3><p>“ghbdsn” becomes “привіт” as you type. Press Shift twice to convert or undo, or to convert selected text.</p></div>
+  <div><h3>Your choice stays</h3><p>A layout you pick by hand is kept while you stay in the same app or site.</p></div>
+  <div><h3>Shortcuts</h3><p>Key combinations or modifier taps, like right ⌘ twice, for layouts and switch groups.</p></div>
+  <div><h3>Private</h3><p>Works entirely on your Mac. Typed text is never saved or sent. <a href="privacy.html">Privacy</a></p></div>
+</section>
+<footer>© 2026 <a href="https://softwareplanetgroup.com">Software Planet Group Ltd.</a> · Ukrainian and English · Support: <a href="mailto:ism@softwareplanetgroup.com">ism@softwareplanetgroup.com</a></footer>
+</main>
+<script>
+// The download button points at the newest zip listed in the update feed.
+fetch("../appcast.xml").then(r => r.text()).then(text => {
+  const item = new DOMParser().parseFromString(text, "application/xml").querySelector("item");
+  if (!item) return;
+  const url = item.querySelector("enclosure").getAttribute("url");
+  const version = item.getElementsByTagNameNS("http://www.andymatuschak.org/xml-namespaces/sparkle", "shortVersionString")[0].textContent;
+  document.getElementById("download").href = url;
+  document.getElementById("version").textContent = `Version ${version} · macOS 13 or later · Apple silicon and Intel · Free`;
+}).catch(() => {});
+</script>
+</body>
+</html>

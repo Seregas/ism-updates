@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Приватність · Input Source Manager</title>
+<link rel="alternate" hreflang="uk" href="privacy.html">
+<link rel="alternate" hreflang="en" href="en/privacy.html">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="lang"><strong>Українська</strong><a href="en/privacy.html">English</a></nav>
+<p><a href="./">← Input Source Manager</a></p>
+<h1>Приватність</h1>
+<p>Input Source Manager працює повністю на вашому Mac і не збирає аналітики. Єдине мережеве з'єднання — перевірка оновлень (<code>seregas.github.io</code>): вона передає лише версію застосунку (у заголовку запиту) і нічого особистого; її можна вимкнути в розділі «Загальні».</p>
+<h3>Що застосунок читає</h3>
+<ul>
+<li>Активний застосунок і, у підтримуваних браузерах, адресу поточної сторінки (через Універсальний доступ) — щоб застосувати ваші правила.</li>
+<li>Натискання клавіш, лише коли ввімкнено «Виправляти текст, набраний не в тій розкладці», — щоб помітити слово в неправильній розкладці. У пам'яті тримаються тільки поточне й попереднє слово.</li>
+<li>Виділений текст, лише коли ви запускаєте «Конвертувати розкладку», — щоб його сконвертувати. Багаторядковий текст вставляється через буфер обміну, попередній вміст якого відновлюється за пів секунди.</li>
+</ul>
+<h3>Що застосунок зберігає</h3>
+<ul>
+<li>Ваші налаштування в <code>~/Library/Application Support/InputSourceManager/settings.json</code>, зокрема слова, які ви скасували або сконвертували вручну (вони показані на вкладці «Набір», звідти їх можна видалити).</li>
+</ul>
+<h3>Чого застосунок ніколи не робить</h3>
+<ul>
+<li>Не зберігає, не записує в журнали й не надсилає набраний текст. Діагностичні журнали не містять набраного тексту.</li>
+<li>Не стежить за полями паролів: захищене введення пропускається.</li>
+</ul>
+<p>Питання: <a href="mailto:ism@softwareplanetgroup.com">ism@softwareplanetgroup.com</a></p>
+<p>Software Planet Group Ltd.</p>
+</main>
+</body>
+</html>

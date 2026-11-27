@@ -1,0 +1,10 @@
+# Static site: index, privacy, appcast.xml (Sparkle update feed) and downloads/*.zip.
+create-pages:
+  image: alpine:3.20
+  script:
+    - mkdir -p public
+    - find . -maxdepth 1 -mindepth 1 ! -name public ! -name .git ! -name .gitlab-ci.yml -exec cp -R {} public/ \;
+  pages:
+    publish: public
+  rules:
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH

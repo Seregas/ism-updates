@@ -14,7 +14,7 @@
 <nav class="lang"><a href="../privacy.html">Українська</a><strong>English</strong></nav>
 <p><a href="./">← Input Source Manager</a></p>
 <h1>Privacy</h1>
-<p>Input Source Manager works entirely on your Mac and collects no analytics. Its network connections are the checks for app and word list updates (<code>seregas.github.io</code>), which send only the app version (in the request header) and nothing personal; update checks can be turned off in General. Sending My words is described below; it is not active yet.</p>
+<p>Input Source Manager works entirely on your Mac and collects no analytics. Its network connections are the checks for app and word list updates (<code>seregas.github.io</code>) and, for voice input only, a one-time download of the speech model (<code>huggingface.co</code>), which send only the app version (in the request header) and nothing personal; update checks can be turned off in General. Sending My words is described below; it is not active yet.</p>
 <h3>What it reads</h3>
 <ul>
 <li>The frontmost app and, in supported browsers, the address of the current page (via Accessibility) — to apply your rules.</li>
@@ -26,6 +26,11 @@
 <ul>
 <li>Your settings in <code>~/Library/Application Support/InputSourceManager/settings.json</code>, including words you undid or converted manually (shown on the Typing tab, where you can remove them).</li>
 <li>Clipboard history, only if you turn it on (it is off by default), in <code>~/Library/Application Support/InputSourceManager/clipboard-history.json</code>, readable only by your account. It is not synced to other devices. Passwords (marked by a password manager or copied from one) are never written to disk: they stay in memory for a few minutes and are gone when the app quits. You can clear the history and exclude apps.</li>
+</ul>
+<h3>Voice input (experimental, off by default)</h3>
+<ul>
+<li>The microphone (the system one, with macOS permission) records only between two presses of the Voice Input shortcut. Speech is recognized on this Mac; neither the audio nor the recognized text is sent anywhere or stored — the text is only typed where the caret is.</li>
+<li>The recognition model (WhisperKit, about 0.6–1.6 GB) is downloaded once from Hugging Face (<code>huggingface.co</code>) into <code>~/Library/Application Support/InputSourceManager/Models</code> when you use voice input or click Download Model. The request contains no personal data. You can delete the model in Settings.</li>
 </ul>
 <h3>My words</h3>
 <ul>

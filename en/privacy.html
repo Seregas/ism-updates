@@ -14,7 +14,7 @@
 <nav class="lang"><a href="../privacy.html">Українська</a><strong>English</strong></nav>
 <p><a href="./">← Input Source Manager</a></p>
 <h1>Privacy</h1>
-<p>Input Source Manager works entirely on your Mac and collects no analytics. Its only network connection is the update check (<code>seregas.github.io</code>), which sends only the app version (in the request header) and nothing personal; it can be turned off in General.</p>
+<p>Input Source Manager works entirely on your Mac and collects no analytics. Its network connections are the checks for app and word list updates (<code>seregas.github.io</code>), which send only the app version (in the request header) and nothing personal; update checks can be turned off in General. Sending My words is described below; it is not active yet.</p>
 <h3>What it reads</h3>
 <ul>
 <li>The frontmost app and, in supported browsers, the address of the current page (via Accessibility) — to apply your rules.</li>
@@ -26,6 +26,12 @@
 <ul>
 <li>Your settings in <code>~/Library/Application Support/InputSourceManager/settings.json</code>, including words you undid or converted manually (shown on the Typing tab, where you can remove them).</li>
 <li>Clipboard history, only if you turn it on (it is off by default), in <code>~/Library/Application Support/InputSourceManager/clipboard-history.json</code>, readable only by your account. It is not synced to other devices. Passwords (marked by a password manager or copied from one) are never written to disk: they stay in memory for a few minutes and are gone when the app quits. You can clear the history and exclude apps.</li>
+</ul>
+<h3>My words</h3>
+<ul>
+<li>Word pairs you add to My words yourself (a literary word, its form and, optionally, the dialect) are stored in the settings file.</li>
+<li>Once word collection starts, these pairs will be sent by default to our server with a random install id made by the app, to grow the word lists for everyone. Nothing else (name, e-mail, typed text) will be sent, and the server will not store IP addresses. Deleting a pair takes it back. The “I don't want to help expand the dialect dictionary” switch in the My words window turns sending off; pairs added while it is on are never sent.</li>
+<li>For now word collection is not running and nothing is sent: changes only wait in <code>~/Library/Application Support/InputSourceManager/word-sharing.json</code>. This page will be updated before collection starts.</li>
 </ul>
 <h3>What it never does</h3>
 <ul>

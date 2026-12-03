@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "url": "wordlists-3.bin",
-  "sha256": "f120a207f99963b5f801ad23eb2cf4eadbf32506a6a59fcb899e8ca803585ea8",
-  "signature": "lDasQFaxxTMlvlGpa7Kb5G2PEG2uRO0oO2hzd90w3PT3Y51QRrn/MN6Ohk6/3iq+AdID38cZ1zqIM9hDh+3LCg=="
+  "version": 4,
+  "url": "wordlists-4.bin",
+  "sha256": "d738c663faa4d481b5e97d3d7424b50bf59eca5c706750cfa6b3d6e919d2881e",
+  "signature": "YSCvX1s8Fs2ubmgX2YqtPa3O6b70/CWBUr2132gr6g4IHCHjJ2SEiEb51xMygi5RzhVFcYyZbc4j4HNvclVUBQ=="
 }

@@ -19,7 +19,7 @@
 <ul>
 <li>The frontmost app and, in supported browsers, the address of the current page (via Accessibility) — to apply your rules.</li>
 <li>The type and label of the field the cursor is in (role, input type, placeholder, label), only when "English in fields for Latin text" is on — to recognise password, e-mail and login fields. The field's contents are never read.</li>
-<li>Keystrokes, only when "Fix text typed in the wrong layout" is on — to notice a word typed in the wrong layout. Only the current and previous word are kept in memory.</li>
+<li>Keystrokes, only when "Fix text typed in the wrong layout" is on — to notice a word typed in the wrong layout. Only the current and previous word are kept in memory. When the caret has moved (a click, arrow keys), as typing starts the app reads once the letters before the caret back to the start of the word (at most 32 characters), to tell a new word from letters added to an existing one; these letters are never stored. Nothing is read in password fields.</li>
 <li>Selected text, only when you trigger Convert Layout — to convert it. Multi-line text is pasted through the clipboard, whose previous contents are restored half a second later.</li>
 </ul>
 <h3>What it stores</h3>

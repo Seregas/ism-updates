@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input Source Manager 0.9.17</title>
+<style>body{font:14px/1.5 -apple-system,sans-serif;margin:12px 16px;color-scheme:light dark}</style></head>
+<body>
+<h3>What's new</h3>
+<ul>
+<li><b>Switching in the middle of a word is reliable again.</b> In Chrome, Claude and other Electron apps the letters already typed sometimes stayed in the old layout ("gitl" instead of "пшед") although the layout itself switched, and a correction now and then left a letter behind ("тnew-new" instead of "new-new"). Fixed: the layout is again switched before the letters are replaced.</li>
+<li><b>Even fewer delays.</b> Long words are checked against the app's own tables too, without asking the spelling service.</li>
+</ul>
+</body></html>

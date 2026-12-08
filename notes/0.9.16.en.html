@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input Source Manager 0.9.16</title>
+<style>body{font:14px/1.5 -apple-system,sans-serif;margin:12px 16px;color-scheme:light dark}</style></head>
+<body>
+<h3>What's new</h3>
+<ul>
+<li><b>Faster switching in the middle of a word.</b> Word beginnings are checked against the app's own tables (VESUM and SCOWL), so the system spelling service, which sometimes held a key for 50–80 ms, is rarely asked.</li>
+<li><b>Fewer wrong switches.</b> English words such as "gitlab" no longer switch to Ukrainian because of rare surnames in the dictionary.</li>
+<li><b>Guard against an accidental double Shift.</b> If a double Shift after an ordinary word such as "машина." would turn it into gibberish, the word stays and is not learned.</li>
+<li><b>New update address</b>: ism.softwareplanetgroup.com. Further updates come from there.</li>
+</ul>
+</body></html>

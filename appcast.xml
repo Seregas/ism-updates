@@ -5,6 +5,16 @@
     <link>https://seregas.github.io/ism-updates/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Version 0.9.19</title>
+      <pubDate>Fri, 11 Dec 2026 11:01:23 GMT</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>0.9.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://ism.softwareplanetgroup.com/notes/0.9.19.en.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="uk">https://ism.softwareplanetgroup.com/notes/0.9.19.uk.html</sparkle:releaseNotesLink>
+      <enclosure url="https://ism.softwareplanetgroup.com/downloads/InputSourceManager-0.9.19.zip" sparkle:edSignature="JcUE54ZnvNfM0ZSTAYDXeDtfc/SeE32v6lkRvZHXPmQYHyhSFao/Xxj2GVe+17JmPttU8q6so+8PdBCoW6k8BA==" length="9894069" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.9.18 beta (37.1)</title>
       <pubDate>Fri, 11 Dec 2026 10:56:30 GMT</pubDate>
       <sparkle:version>37.1</sparkle:version>

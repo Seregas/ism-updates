@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input Source Manager 0.9.23 beta (41.1)</title>
+<style>body{font:14px/1.5 -apple-system,sans-serif;margin:12px 16px;color-scheme:light dark}</style></head>
+<body>
+<h3>Beta</h3>
+<ul>
+<li><b>Live voice input types while you speak.</b> A comma or period Whisper gave on its own stopped typing until the end of the recording — the text appeared only after the key was released. Now it is typed as you go.</li>
+<li><b>Spaces between sentences.</b> No more "Добре,давай" or "спробуємо.І".</li>
+<li><b>Fewer made-up words on pauses.</b> Sound marks in brackets ("[music]") and phrases Whisper itself is unsure of are dropped; speech is told from room noise by a threshold that adapts to the room.</li>
+<li>Voice log for checking: <code>defaults write com.softwareplanetgroup.ism DebugLogVoice -bool YES</code> (records the dictated text in ~/Library/Logs/InputSourceManager/voice.log).</li>
+</ul>
+</body></html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input Source Manager 0.9.25 beta (45.2)</title>
+<style>body{font:14px/1.5 -apple-system,sans-serif;margin:12px 16px;color-scheme:light dark}</style></head>
+<body>
+<h3>Beta: voice input</h3>
+<ul>
+<li><b>Keys with their own language and model.</b> “Add a key with its own language” in the voice input settings: for example, hold one key for Ukrainian and another for English. The language can be set for Whisper models; Parakeet hears it itself.</li>
+<li><b>No active text field: the text goes to the clipboard.</b> What you said is not lost: it is copied, and a message says so. When the app does not say whether a field is active, the text is both typed and copied.</li>
+<li><b>Speech is told from noise</b> by a small neural network (Silero VAD) on this Mac: quiet speech is not skipped, knocks and key clicks are not turned into words.</li>
+<li><b>Names and terms.</b> A list of words voice input should know. After a colon, add how a word comes out when recognized wrong: “OLX: олх, о ел ікс”.</li>
+<li><b>End of a phrase.</b> After the key is released, recording goes on for 0.3 s, and up to 0.7 s while you are still speaking.</li>
+</ul>
+<p>Each of these can be turned off in Settings.</p>
+</body></html>

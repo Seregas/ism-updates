@@ -29,7 +29,7 @@
 </ul>
 <h3>Voice input (experimental, off by default)</h3>
 <ul>
-<li>The microphone (the system one, with macOS permission) records only between two presses of the Voice Input shortcut. Speech is recognized on this Mac; neither the audio nor the recognized text is sent anywhere or stored — the text is only typed where the caret is.</li>
+<li>The microphone (the system one, with macOS permission) records only between two presses of the Voice Input shortcut or while you hold the chosen key, and up to 0.7 s after that (can be turned off). Speech is recognized on this Mac; neither the audio nor the recognized text is sent anywhere or stored — the text is only typed where the caret is. If no text field is active, the recognized text is copied to the clipboard (can be turned off).</li>
 <li>The recognition model (WhisperKit, about 0.6–1.6 GB, or Parakeet, 740 MB) is downloaded once from Hugging Face (<code>huggingface.co</code>) into <code>~/Library/Application Support/InputSourceManager/Models</code> when you use voice input or click Download Model. The request contains no personal data. You can delete the model in Settings.</li>
 </ul>
 <h3>My words</h3>
